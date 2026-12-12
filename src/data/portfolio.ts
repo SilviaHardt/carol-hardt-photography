@@ -71,7 +71,7 @@ export const PHOTOGRAPHER_PROFILE: PhotographerProfile = {
   portraitAlt: 'Portrait of Carol Hardt by the Golden Gate Bridge and San Francisco Bay',
   portraitAspectRatio: '3 / 4',
   shortBio:
-    "Hi, I'm Carol. I am a photography student at the College of San Mateo, where I am developing my skills and exploring different approaches to digital photography. I enjoy capturing portraits, nature, and everyday moments while experimenting with natural light, composition, and editing. Through photography, I have learned to see ordinary surroundings from different perspectives and express creativity through visual storytelling. I am currently based in San Mateo, California.",
+    "Hi, I'm Carol. I'm a college student with a growing passion for photography, constantly developing my skills and exploring different approaches to digital photography.\n\nI enjoy capturing portraits, nature, and everyday moments, while experimenting with natural light, composition, and photo editing. Through photography, I've learned to appreciate the beauty in ordinary surroundings, discover new perspectives, and express my creativity through visual storytelling.\n\nI'm currently based in San Mateo, California.",
   photographyInterests: '',
   artisticApproach: '',
   closingNote: 'Thank you for visiting!',

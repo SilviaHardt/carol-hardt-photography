@@ -73,8 +73,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ profile, onBackToGallery }
 
           <div aria-hidden="true" className="w-12 h-px bg-charcoal/20 my-7" />
 
-          <div className="text-[15px] sm:text-base leading-[1.8] text-charcoal/90 max-w-[62ch]">
-            <p className="text-justify">{profile.shortBio}</p>
+          <div className="space-y-4 text-[15px] sm:text-base leading-[1.8] text-charcoal/90 max-w-[62ch]">
+            {profile.shortBio.split('\n\n').map((paragraph, index) => (
+              <p key={index} className="text-justify">
+                {paragraph}
+              </p>
+            ))}
           </div>
 
           <div className="mt-10 pt-7 border-t border-stone-line/70 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
